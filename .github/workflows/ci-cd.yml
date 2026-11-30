@@ -44,6 +44,7 @@ jobs:
       - name: Scan kerentanan (Trivy)
         uses: aquasecurity/trivy-action@master
         with:
+          scan-type: "tarball"
           input: image.tar
           severity: CRITICAL,HIGH
           exit-code: "1"
